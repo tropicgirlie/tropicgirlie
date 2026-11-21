@@ -26,13 +26,12 @@ Some of my most successful product work happens behind private repositories, res
 | [Count Me In: Dyscalculia](https://github.com/tropicgirlie/count-me-in-dyscalculia-website) | A dyscalculia website concept and implementation. |
 | [Closet, in rotation](https://tropicgirlie.github.io/closet-in-rotation/) | A local-first wardrobe tool for putting outfits together from clothes you own. |
 | [What Leaves Home](https://tropicgirlie.github.io/what-leaves-home/) | A private household journal for noticing and reducing waste. |
+| [Pharmakon](https://tropicgirlie.github.io/pharmakon/) | A living archive of medicinal plants and the indigenous knowledge that has kept them. |
 
 ## What I’m exploring
 
 - Product design, UX research and AI-assisted workflows
 - Care, cognitive load and accessible interfaces
 - Small tools that help people do more with what they already have
-
-I share works in progress as I build. The useful part is not only the polished screen, but the decisions, edge cases and revisions behind it.
 
 <p align="center"><a href="https://www.luana.systems">See more at luana.systems ↗</a></p>
