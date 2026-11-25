@@ -27,6 +27,7 @@ Some of my most successful product work happens behind private repositories, res
 | [Closet, in rotation](https://tropicgirlie.github.io/closet-in-rotation/) | A local-first wardrobe tool for putting outfits together from clothes you own. |
 | [What Leaves Home](https://tropicgirlie.github.io/what-leaves-home/) | A private household journal for noticing and reducing waste. |
 | [Pharmakon](https://tropicgirlie.github.io/pharmakon/) | A living archive of medicinal plants and the indigenous knowledge that has kept them. |
+| [VoiceNoite](https://tropicgirlie.github.io/voicenoite/) | A voice note app in Brazilian Portuguese that turns spoken thoughts into clean writing. |
 
 ## What I’m exploring
 
