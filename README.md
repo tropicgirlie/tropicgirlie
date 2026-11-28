@@ -35,4 +35,6 @@ Some of my most successful product work happens behind private repositories, res
 - Care, cognitive load and accessible interfaces
 - Small tools that help people do more with what they already have
 
+If something here helped you, [buy me a coffee](https://buymeacoffee.com/luana.designs). It’s the closest I’ve come to getting paid for saying “one more thing.”
+
 <p align="center"><a href="https://www.luana.systems">See more at luana.systems ↗</a></p>
