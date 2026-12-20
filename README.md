@@ -22,7 +22,7 @@ Some of my most successful product work happens behind private repositories, res
 | --- | --- |
 | [Trauma-informed UI](https://github.com/tropicgirlie/trauma-informed-ui) | Reusable interface patterns shaped around safety, autonomy and care. |
 | [Cognitive Engine](https://github.com/tropicgirlie/cognitive-engine) | Evidence-led UX interventions for messy product problems. |
-| [Carefolio](https://github.com/tropicgirlie/carefolio) | A care index dashboard with a documented score feed used by RemoteShe. |
+| [Carefolio](https://www.carefolio.io) | A care index dashboard with a documented score feed used by RemoteShe. |
 | [Count Me In: Dyscalculia](https://github.com/tropicgirlie/count-me-in-dyscalculia-website) | A dyscalculia website concept and implementation. |
 | [Closet, in rotation](https://tropicgirlie.github.io/closet-in-rotation/) | A local-first wardrobe tool for putting outfits together from clothes you own. |
 | [What Leaves Home](https://tropicgirlie.github.io/what-leaves-home/) | A private household journal for noticing and reducing waste. |
